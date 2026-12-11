@@ -30,3 +30,5 @@
 ### Folder Grouping
 
 ### Forced Asset Type
+
+### Forced Texture Type
