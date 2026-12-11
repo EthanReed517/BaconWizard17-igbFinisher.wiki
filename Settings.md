@@ -32,3 +32,5 @@
 ### Forced Asset Type
 
 ### Forced Texture Type
+
+# Search in Files for Settings
